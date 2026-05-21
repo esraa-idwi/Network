@@ -1,0 +1,16 @@
+D:\توثيق\CompressionProject\CompressionClient\bin\Debug\net9.0-windows\CompressionClient.exe
+D:\توثيق\CompressionProject\CompressionClient\bin\Debug\net9.0-windows\CompressionClient.deps.json
+D:\توثيق\CompressionProject\CompressionClient\bin\Debug\net9.0-windows\CompressionClient.runtimeconfig.json
+D:\توثيق\CompressionProject\CompressionClient\bin\Debug\net9.0-windows\CompressionClient.dll
+D:\توثيق\CompressionProject\CompressionClient\bin\Debug\net9.0-windows\CompressionClient.pdb
+D:\توثيق\CompressionProject\CompressionClient\obj\Debug\net9.0-windows\CompressionClient.Form1.resources
+D:\توثيق\CompressionProject\CompressionClient\obj\Debug\net9.0-windows\CompressionClient.csproj.GenerateResource.cache
+D:\توثيق\CompressionProject\CompressionClient\obj\Debug\net9.0-windows\CompressionClient.GeneratedMSBuildEditorConfig.editorconfig
+D:\توثيق\CompressionProject\CompressionClient\obj\Debug\net9.0-windows\CompressionClient.AssemblyInfoInputs.cache
+D:\توثيق\CompressionProject\CompressionClient\obj\Debug\net9.0-windows\CompressionClient.AssemblyInfo.cs
+D:\توثيق\CompressionProject\CompressionClient\obj\Debug\net9.0-windows\CompressionClient.csproj.CoreCompileInputs.cache
+D:\توثيق\CompressionProject\CompressionClient\obj\Debug\net9.0-windows\CompressionClient.dll
+D:\توثيق\CompressionProject\CompressionClient\obj\Debug\net9.0-windows\refint\CompressionClient.dll
+D:\توثيق\CompressionProject\CompressionClient\obj\Debug\net9.0-windows\CompressionClient.pdb
+D:\توثيق\CompressionProject\CompressionClient\obj\Debug\net9.0-windows\CompressionClient.genruntimeconfig.cache
+D:\توثيق\CompressionProject\CompressionClient\obj\Debug\net9.0-windows\ref\CompressionClient.dll
